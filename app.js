@@ -22,6 +22,10 @@ if (country == "pakistan") {
 
 
 
+var fruits = ["banana","apple","mango","graps","strawberry","papaya","pomigranits","orange"]
+console.log(fruits[5]);
+
+
 
 
 
